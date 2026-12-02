@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-02T10:45:39+00:00",
-  "forecast_day": "2026-12-03",
-  "last_price_day": "2026-12-02",
+  "run_utc": "2026-12-02T13:50:11+00:00",
+  "forecast_day": "2026-12-04",
+  "last_price_day": "2026-12-03",
   "exog_available": false,
-  "code_version": "a97dee8",
+  "code_version": "609d856",
   "models": {
     "naive_mixed": {
       "status": "ok",
@@ -23,11 +23,11 @@
     },
     "mlp": {
       "status": "ok",
-      "seconds": 4
+      "seconds": 5
     },
     "sarima": {
       "status": "ok",
-      "seconds": 123
+      "seconds": 111
     }
   }
 }
