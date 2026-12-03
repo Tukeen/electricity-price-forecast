@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-02T13:50:11+00:00",
-  "forecast_day": "2026-12-04",
-  "last_price_day": "2026-12-03",
+  "run_utc": "2026-12-03T15:00:35+00:00",
+  "forecast_day": "2026-12-05",
+  "last_price_day": "2026-12-04",
   "exog_available": false,
-  "code_version": "609d856",
+  "code_version": "df0906d",
   "models": {
     "naive_mixed": {
       "status": "ok",
@@ -15,7 +15,7 @@
     },
     "lear": {
       "status": "ok",
-      "seconds": 0
+      "seconds": 1
     },
     "xgb": {
       "status": "ok",
@@ -27,7 +27,7 @@
     },
     "sarima": {
       "status": "ok",
-      "seconds": 111
+      "seconds": 186
     }
   }
 }
