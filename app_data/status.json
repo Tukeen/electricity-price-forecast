@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-08T01:52:29+00:00",
+  "run_utc": "2026-12-08T04:58:57+00:00",
   "forecast_day": "2026-12-09",
   "last_price_day": "2026-12-08",
   "exog_available": false,
-  "code_version": "3183d33",
+  "code_version": "5fe1b8c",
   "models": {
     "naive_mixed": {
       "status": "ok",
